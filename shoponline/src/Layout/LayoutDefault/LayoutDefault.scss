@@ -1,0 +1,54 @@
+.layout-default {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9fafb; // nền tổng thể nhẹ nhàng
+
+  &_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e3a8a; // xanh dương đậm sang trọng
+    color: #fff;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+
+    a {
+      color: #fff;
+      font-size: 1.4rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: color 0.2s;
+
+      &:hover {
+        color: #93c5fd; // xanh dương nhạt hover
+      }
+    }
+  }
+
+  &_logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+
+  &_cart {
+    position: relative;
+  }
+
+  &_main {
+    flex: 1;
+    padding: 2rem;
+    background-color: #f1f5f9; // nền nội dung sáng và dễ nhìn
+    color: #1f2937;
+    font-size: 1rem;
+  }
+
+  &_footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #e5e7eb;
+    color: #6b7280;
+    font-size: 0.9rem;
+  }
+}
