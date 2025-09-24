@@ -6,23 +6,36 @@ This repository contains the source code for \*\*Shop Online\*\*, built with \*\
 
 
 
-\## 📂 Features
+---
 
-\- Core functionality implemented in JavaScript  
 
-\- Easy to extend and customize  
 
-\- Clean and simple project structure  
+\## ✨ Features
+
+\- ⚡ Core functionality implemented in \*\*JavaScript\*\*
+
+\- 🛠️ Easy to extend and customize
+
+\- 📂 Clean and simple project structure
+
+
+
+---
 
 
 
 \## 🚀 Getting Started
 
-1\. Clone the repository:
+
+
+1\. \*\*Clone the repository\*\*  
 
 &nbsp;  ```bash
 
-&nbsp;  git clone https://github.com/your-username/shop-online.git
+&nbsp;  https://github.com/NTD0411/ShopOnline
+
+
+© 2025 Entidi
 
 
 
